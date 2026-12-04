@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+data/raw/
+# results/*.png are committed so the README shows them
+
+
+.ipynb_checkpoints/
